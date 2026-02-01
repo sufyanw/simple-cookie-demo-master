@@ -1,4 +1,6 @@
-Copy and paste the following into your terminal to deploy the app to Heroku:
+# [App Link on Heroku](https://simple-cookie-demo-master-8bfd4fcafee6.herokuapp.com/)
+
+## Instructions to deploy to Heroku:
 
 ```bash
 # Login to Heroku and Container Registry
